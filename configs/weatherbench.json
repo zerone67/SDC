@@ -1,0 +1,27 @@
+{
+  "seeds": [
+    9301,
+    9302,
+    9303
+  ],
+  "test_start_seed": 9303,
+  "trajectories": 256,
+  "step_hours": 6,
+  "lead_hours": [
+    24,
+    72,
+    120
+  ],
+  "gsno_epochs": 30,
+  "sdc_epochs": 20,
+  "patience": 8,
+  "batch_size": 32,
+  "workers": 4,
+  "learning_rate": 0.0004,
+  "betas": [
+    0.9,
+    0.99
+  ],
+  "current_rank": 4,
+  "spectral_rank": 4
+}

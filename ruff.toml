@@ -1,0 +1,9 @@
+target-version = "py310"
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[lint.per-file-ignores]
+"sdc/_harmonics/*.py" = ["E741"]
+"sdc/*/backbone.py" = ["E712", "E741"]
+"sdc/swe/shallow_water_equations.py" = ["E741"]

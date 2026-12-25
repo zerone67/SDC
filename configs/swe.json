@@ -1,0 +1,27 @@
+{
+  "data": {
+    "resolution": [
+      128,
+      256
+    ],
+    "epochs": 60,
+    "test_examples": 50,
+    "test_hours": 10,
+    "model_step_seconds": 3600,
+    "solver_substeps": 60,
+    "data_seed": 666,
+    "test_seed": 333,
+    "solver_batch_size": 8,
+    "train_examples": 256,
+    "val_examples": 8
+  },
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "gsno_seed": 666,
+  "sdc_seed": 667,
+  "gsno_epochs": 50,
+  "sdc_epochs": 50,
+  "gsno_extended_epochs": 60,
+  "current_rank": 4,
+  "spectral_rank": 4
+}

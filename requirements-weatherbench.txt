@@ -1,0 +1,3 @@
+-r requirements.txt
+xarray==2024.11.0
+netCDF4==1.7.2

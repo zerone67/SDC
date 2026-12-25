@@ -1,0 +1,119 @@
+{
+  "swe": {
+    "training_data": "online SWE solver",
+    "seed": 666,
+    "epochs": 50,
+    "batch_size": 16,
+    "micro_batch_size": 4,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "train_examples": 256,
+    "val_examples": 8,
+    "models": {
+      "fno": {
+        "n_modes": [
+          12,
+          12
+        ],
+        "hidden_channels": 64,
+        "n_layers": 4,
+        "lifting_channel_ratio": 2,
+        "projection_channel_ratio": 2,
+        "positional_embedding": "grid",
+        "use_channel_mlp": true,
+        "factorization": null,
+        "in_channels": 3,
+        "out_channels": 3
+      },
+      "sfno": {
+        "embed_dim": 32,
+        "num_layers": 4,
+        "scale_factor": 4,
+        "grid": "equiangular",
+        "grid_internal": "legendre-gauss",
+        "big_skip": true,
+        "use_mlp": true,
+        "normalization_layer": "none",
+        "pos_embed": false
+      },
+      "sinenet": {
+        "time_history": 1,
+        "time_future": 1,
+        "hidden_channels": 32,
+        "num_waves": 6,
+        "mult": 1,
+        "num_layers": 4,
+        "num_blocks": 1,
+        "padding_mode": "circular",
+        "activation": "gelu",
+        "norm": true,
+        "residual": true,
+        "wave_residual": true,
+        "disentangle": true,
+        "down_pool": true,
+        "avg_pool": true,
+        "up_interpolation": true,
+        "interpolation_mode": "bicubic",
+        "n_input_scalar_components": 1,
+        "n_input_vector_components": 1,
+        "n_output_scalar_components": 1,
+        "n_output_vector_components": 1
+      },
+      "transolver": {
+        "n_hidden": 32,
+        "n_layers": 3,
+        "n_heads": 4,
+        "mlp_ratio": 1,
+        "slice_num": 16,
+        "dropout": 0.0,
+        "space_dim": 2,
+        "fun_dim": 3,
+        "out_dim": 3,
+        "Time_Input": false,
+        "unified_pos": false,
+        "H": 128,
+        "W": 256
+      }
+    }
+  },
+  "weatherbench": {
+    "seeds": [
+      9301,
+      9302,
+      9303
+    ],
+    "test_start_seed": 9303,
+    "batch_size": 32,
+    "epochs": 30,
+    "patience": 8,
+    "learning_rate": 0.0004,
+    "models": {
+      "fno": {
+        "name": "FNO",
+        "width": 48,
+        "layers": 4,
+        "modes_lat": 16,
+        "modes_lon": 16
+      },
+      "sfno": {
+        "name": "SFNO",
+        "embed_dim": 64,
+        "num_layers": 4,
+        "scale_factor": 2
+      },
+      "sinenet": {
+        "name": "SineNet-WB",
+        "width": 48,
+        "waves": 4
+      },
+      "transolver": {
+        "name": "Transolver-WB",
+        "width": 256,
+        "layers": 6,
+        "heads": 8,
+        "slices": 32,
+        "mlp_ratio": 4
+      }
+    }
+  }
+}
