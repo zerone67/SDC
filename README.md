@@ -11,7 +11,16 @@ SDC calibrates a frozen neural operator. Each block combines a shared low-rank u
 | Shallow-water equations (SWE) | [swe.json](configs/swe.json) | [SWE model](sdc/swe/model.py) | 5 h and 10 h MRE |
 | WeatherBench v1 (WB) | [weatherbench.json](configs/weatherbench.json) | [WB model](sdc/weatherbench/model.py) | 24 h, 72 h and 120 h ACC and relative L2 |
 
-Both examples train GSNO and then calibrate SDC from the best validation checkpoint. The [comparison settings](configs/comparisons.json) record the hyperparameters for the other four main-table models. The command-line runners cover GSNO and SDC. All checkpoints are created locally.
+Both examples train GSNO and then calibrate SDC from the best validation checkpoint. The command-line runners cover GSNO and SDC. The [comparison settings](configs/comparisons.json) record hyperparameters for the other four models, whose implementations are outside this release. No checkpoints or datasets are included.
+
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| [sdc/](sdc/) | SDC implementation, backbones, data preparation and evaluation |
+| [configs/](configs/) | Experiment configurations and recorded baseline settings |
+| [tests/](tests/) | Dataset-free checks |
+| [THIRD_PARTY.md](THIRD_PARTY.md) | Source attribution and data notices |
 
 ## Setup
 
