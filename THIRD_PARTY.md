@@ -13,3 +13,5 @@ The SWE backbone uses the installed torch-harmonics package. The numerical solve
 The comparison settings refer to FNO (Li et al.), SFNO (Bonev et al.), SineNet (Zhang et al.) and Transolver (Wu et al.). Their implementations are external to this release.
 
 WeatherBench v1 is described by [Rasp et al.](https://doi.org/10.1029/2020MS002203) and uses [ERA5](https://doi.org/10.1002/qj.3803). Obtain the data from its provider and follow the applicable data license. This distribution contains no WeatherBench or ERA5 data.
+
+The license and copyright notices in the source files apply to the corresponding third-party components. Check the terms of each external baseline implementation before redistributing it.
