@@ -1,9 +1,9 @@
-# SDC · State-Dependent Propagation Defect Correction
+# State-Dependent Propagation Defect Correction (SDC)
 
-**Correcting State-Dependent Propagation Defects for Operator Learning**
+This repository contains the official implementation of **Correcting State-Dependent Propagation Defects for Operator Learning**
+(ICLR 2027)
 
-Jiayi Lin, Hao Tang, Chao Li and Jun Liang · ICLR 2027
-
+## Overview
 SDC calibrates a frozen neural operator. Each block combines a shared low-rank update to its spherical spectral kernel with a nonlinear bottleneck applied to the current hidden state. Both corrections start at zero. Training uses one-step transitions. Evaluation feeds each prediction back into the same model.
 
 | Task | Configuration | SDC implementation | Evaluation |
@@ -24,15 +24,13 @@ Both examples train GSNO and then calibrate SDC from the best validation checkpo
 
 ## Setup
 
-Run commands from the repository root in a fresh Python 3.10 environment. The SWE reproduction used PyTorch 2.5.1 with CUDA 12.1, NumPy 2.2.6 and torch-harmonics 0.8.0.
+Python 3.10; PyTorch 2.5.1 with CUDA 12.1, NumPy 2.2.6 and torch-harmonics 0.8.0.
 
 ```bash
 python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests
 ```
-
-The tests check the cache protocol, zero initialization, gradient flow through both SDC branches and WeatherBench aggregation. They require no datasets.
 
 ## SWE
 
@@ -44,7 +42,7 @@ With an existing cache, point `--cache` at the directory containing `manifest.js
 python -m sdc.swe prepare --cache data/swe
 ```
 
-Use `prepare --resume` to continue an interrupted build. Training and evaluation require CUDA.
+Use `prepare --resume` to continue an interrupted build.
 
 ```bash
 python -m sdc.swe train --cache data/swe --output runs/swe
