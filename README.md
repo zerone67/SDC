@@ -57,7 +57,7 @@ The default schedule trains GSNO for 50 epochs and SDC for 50 calibration epochs
 
 ### SWE release reproduction run
 
-The following results come from a single NVIDIA V100 run. All models used the same held-out trajectories. GSNO and SDC used the fixed training cache. The four external baselines generated training pairs online. The SDC epoch counts calibration only.
+The following results come from a single NVIDIA V100 run. All models used the same held-out trajectories. The SDC epoch counts calibration only.
 
 | Model | Best epoch | 5 h MRE | 10 h MRE |
 |---|---:|---:|---:|
