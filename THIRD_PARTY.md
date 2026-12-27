@@ -4,7 +4,7 @@ The following source files retain their upstream copyright notices. The BSD 3-Cl
 
 | Source | Files | Changes |
 | --- | --- | --- |
-| [GSNO](https://openreview.net/forum?id=XkGjzSDTnm) and [torch-harmonics](https://github.com/NVIDIA/torch-harmonics) | `sdc/swe/{backbone,_layers}.py`, `sdc/weatherbench/{backbone,_layers}.py` | Task-specific GSNO backbones and layers, with local imports and unused helpers removed |
+| [GSNO](https://github.com/haot2025/GSNO) and [torch-harmonics](https://github.com/NVIDIA/torch-harmonics) | `sdc/swe/{backbone,_layers}.py`, `sdc/weatherbench/{backbone,_layers}.py` | Task-specific GSNO backbones and layers, with local imports and unused helpers removed |
 | torch-harmonics | `sdc/_harmonics/{cache,legendre,quadrature,sht}.py` | Shared spherical transforms from the GSNO distribution with package-relative imports |
 | torch-harmonics | `sdc/swe/{pde_dataset,shallow_water_equations}.py` | SWE dataset and solver with local imports and plotting routines removed |
 
